@@ -1,0 +1,20 @@
+{
+  "name": "deterministic-token-utils",
+  "version": "1.0.0",
+  "description": "Small deterministic formatting and validation helpers with zero runtime dependencies",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "deterministic",
+    "formatting",
+    "validation",
+    "tokens"
+  ],
+  "license": "MIT"
+}
